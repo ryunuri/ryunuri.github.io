@@ -36,7 +36,10 @@ __B.S., Computer Science and Engineering__
 
 ## Publications
 
-### International Conferences & Journals
+### International
+
+`2025`
+__Nuri Ryu__, Jiyun Won, Jooeun Son, Minsu Gong, Joo-Haeng Lee, Sunghyun Cho, “Elevating 3D Models: High-Quality Texture and Geometry Refinement from a Low-Quality Model”, ACM __SIGGRAPH__ 2025
 
 `2023`
 __Nuri Ryu__, Minsu Gong, Geonung Kim, Joo-Haeng Lee, Sunghyun Cho, “360° Reconstruction From a Single Image Using Space Carved Outpainting”, ACM __SIGGRAPH Asia__ 2023
@@ -45,7 +48,12 @@ __Nuri Ryu__, Minsu Gong, Geonung Kim, Joo-Haeng Lee, Sunghyun Cho, “360° Rec
 Wonjoon jin, __Nuri Ryu__, Geonung Kim, Seung-Hwan Baek, Sunghyun Cho, "Dr.3D: Adapting 3D GANs to Artistic Drawings", ACM __SIGGRAPH Asia__ 2022
 
 
-### Domestic Conferences & Journals
+### Domestic
+`2025`
+__Nuri Ryu__, Jiyun Won, Jooeun Son, Minsu Gong, Joo-Haeng Lee, Sunghyun Cho, “저품질 3D 모델의 텍스처 및 기하 품질 향상”, KCGS 2025
+
+`2025`
+Minsu Gong, __Nuri Ryu__, Jungseul Ok, Sunghyun Cho, “확산 모델 기반 영상 편집을 위한 영상 구조 유지 기법”, IPIU 2025
 
 `2023`
 __Nuri Ryu__, Minsu Gong, Geonung Kim, Joo-Haeng Lee, Sunghyun Cho, “스페이스 카브드 아웃페인팅을 활용한 단일 영상 360° 복원”, KCGS 2023
@@ -55,6 +63,13 @@ Wonjoon jin, __Nuri Ryu__, Geonung Kim, Seung-Hwan Baek, Sunghyun Cho, "예술�
 
 
 ## Honors
+`July. 2025`
+__CLO Paper Award 2025__
+- Awarded by the Korea Computer Graphics Society and  <a href="https://www.clo3d.com/">CLO</a>
+
+`July. 2024`
+__M.S. Paper Award 2024__
+- Awarded by the Korea Computer Graphics Society
 
 `Feb. 2022`
 __Graduated Magna Cum Laude__
@@ -109,4 +124,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-June 2024
+July. 2025

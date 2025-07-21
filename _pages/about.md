@@ -142,14 +142,52 @@ header:
 # Recent News
 ---
 
-| **09/2024** | Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>. |
-| **09/2023** | Our paper on 3D GAN adaptation to artistic drawings (Dr.3D) is accepted to <a href="https://sa2022.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2022</a>. |
+| **05/2025** | Our paper on 3D Refinement (Elevate3D) is accepted to <a href="https://s2025.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH 2025</a>. |
+| **09/2023** | Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>. |
+| **09/2022** | Our paper on 3D GAN adaptation to artistic drawings (Dr.3D) is accepted to <a href="https://sa2022.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2022</a>. |
 
 
 # Publications
 ---
 
 <table>
+  <tr>
+    <td class="publication-image">
+      <img src="/assets/images/elevate3d.jpg" alt="Image description" style="width: 100%;">
+    </td>
+    <td class="publication-details">
+      <h4>Elevating 3D Models: High-Quality Texture and Geometry Refinement from a Low-Quality Model</h4>
+      <div class="authors"><strong>Nuri Ryu</strong>, Jiyun Won, Jooeun Son, Minsu Gong, Joo-Haeng Lee, Sunghyun Cho</div>
+      <div class="conference">ACM <strong>SIGGRAPH</strong>, Vancouver, Canada, 2025</div>
+      <div class="links">
+        <a href="http://cg.postech.ac.kr/research/Elevate3D" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
+        <a href="https://www.arxiv.org/abs/2507.11465" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
+        <a href="https://github.com/ryunuri/Elevate3D" class="badge"><i class="fas fa-code"></i>Code</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
+      </div>
+      <div id="bibtex1" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex1')"><i class="fas fa-copy"></i> Copy</button>
+        <pre class="bibtex-content">
+@inproceedings{10.1145/3721238.3730701,
+author = {Ryu, Nuri and Won, Jiyun and Son, Jooeun and Gong, Minsu and Lee, Joo-Haeng and Cho, Sunghyun},
+title = {Elevating 3D Models: High-Quality Texture and Geometry Refinement from a Low-Quality Model},
+year = {2025},
+isbn = {9798400715402},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3721238.3730701},
+doi = {10.1145/3721238.3730701},
+booktitle = {ACM SIGGRAPH 2025 Conference Papers},
+articleno = {},
+numpages = {12},
+keywords = {3D model refinement, texture enhancement, geometry refinement, computer graphics, 3D vision},
+location = {Vancouver, BC, Canada},
+series = {SIGGRAPH '25}
+}
+        </pre>
+      </div>
+    </td>
+  </tr>
   <tr>
     <td class="publication-image">
       <img src="/assets/images/pop3d.jpg" alt="Image description" style="width: 100%;">
@@ -162,10 +200,10 @@ header:
         <a href="http://cg.postech.ac.kr/research/POP3D" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://arxiv.org/abs/2309.10279" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://github.com/ryunuri/POP3D" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex2')"><i class="fas fa-book"></i>BibTeX</a>
       </div>
-      <div id="bibtex1" class="bibtex">
-        <button class="copy-btn" onclick="copyBibtex('bibtex1')"><i class="fas fa-copy"></i> Copy</button>
+      <div id="bibtex2" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex2')"><i class="fas fa-copy"></i> Copy</button>
         <pre class="bibtex-content">
 @inproceedings{10.1145/3610548.3618240,
   author    = {Ryu, Nuri and Gong, Minsu and Kim, Geonung and Lee, Joo-Haeng and Cho, Sunghyun},
@@ -198,10 +236,10 @@ header:
         <a href="https://jinwonjoon.github.io/dr3d/" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://arxiv.org/abs/2211.16798" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://jinwonjoon.github.io/dr3d/" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex2')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex3')"><i class="fas fa-book"></i>BibTeX</a>
       </div>
-      <div id="bibtex2" class="bibtex">
-        <button class="copy-btn" onclick="copyBibtex('bibtex2')"><i class="fas fa-copy"></i> Copy</button>
+      <div id="bibtex3" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex3')"><i class="fas fa-copy"></i> Copy</button>
         <pre class="bibtex-content">
 @inproceedings{10.1145/3550469.3555422,
   author = {Jin, Wonjoon and Ryu, Nuri and Kim, Geonung and Baek, Seung-Hwan and Cho, Sunghyun},
