@@ -38,6 +38,11 @@ __B.S., Computer Science and Engineering__
 
 ### International
 
+*\* Denotes equal contribution*
+
+`2026`
+Minsu Gong\*, __Nuri Ryu__\*, Jungseul Ok, Sunghyun Cho, “Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss”, The IEEE/CVF Winter Conference on Applications of Computer Vision (__WACV__) 2026
+
 `2025`
 __Nuri Ryu__, Jiyun Won, Jooeun Son, Minsu Gong, Joo-Haeng Lee, Sunghyun Cho, “Elevating 3D Models: High-Quality Texture and Geometry Refinement from a Low-Quality Model”, ACM __SIGGRAPH__ 2025
 
@@ -80,7 +85,6 @@ __Global Leadership Program Scholarship__
 > Awarded by the Department of Computer Science and Engineering, POSTECH
 
 ## Experiences
-
 `Jan. 2022 - Feb. 2022`
 __Internsip at <a href="https://www.skhynix.com/">SK hynix</a>__
 > Conducted a project on defect analysis of Main WL Vth distribution data. 
@@ -89,6 +93,9 @@ Experimented with SVM-based defect classification and a CNN-based direct data in
 `June. 2020 - Aug. 2020`
 __Internship at InnerSensor__
 > Worked on an IoT project to enable real-time processing of sensor measurements using the Bluetooth Low Energy (BLE) protocol.
+
+## Activities
+Conference reviewer: International Conference on Computer Vision (ICCV)
 
 ## Language
 
@@ -124,4 +131,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-July. 2025
+Nov. 2025

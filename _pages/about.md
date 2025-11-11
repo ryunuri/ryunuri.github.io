@@ -142,6 +142,7 @@ header:
 # Recent News
 ---
 
+| **11/2025** | Our paper on a novel structure-preservation loss (SPL) is accepted to <a href="https://wacv.thecvf.com/Conferences/2026" target="_blank" style="color: #a76bcf;">WACV 2026</a>. |
 | **05/2025** | Our paper on 3D Refinement (Elevate3D) is accepted to <a href="https://s2025.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH 2025</a>. |
 | **09/2023** | Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>. |
 | **09/2022** | Our paper on 3D GAN adaptation to artistic drawings (Dr.3D) is accepted to <a href="https://sa2022.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2022</a>. |
@@ -151,6 +152,16 @@ header:
 ---
 
 <table>
+  <tr>
+    <td class="publication-image">
+      <img src="/assets/images/spl.png" alt="Image description" style="width: 100%;">
+    </td>
+    <td class="publication-details">
+      <h4>Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss</h4>
+      <div class="authors">Minsu Gong*, <strong>Nuri Ryu*</strong>, Jungseul Ok, Sunghyun Cho</div>
+      <div class="conference"><strong>WACV</strong>, Tucson, Arizona, 2026 </div>
+    </td>
+  </tr>
   <tr>
     <td class="publication-image">
       <img src="/assets/images/elevate3d.jpg" alt="Image description" style="width: 100%;">
