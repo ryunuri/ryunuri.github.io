@@ -95,7 +95,10 @@ __Internship at InnerSensor__
 > Worked on an IoT project to enable real-time processing of sensor measurements using the Bluetooth Low Energy (BLE) protocol.
 
 ## Activities
-Conference reviewer: International Conference on Computer Vision (ICCV)
+__Peer Review__
+> International Conference on Computer Vision (ICCV)
+
+> The Winter Conference on Applications of Computer Vision (WACV)
 
 ## Language
 
