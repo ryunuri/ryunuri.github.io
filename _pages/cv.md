@@ -68,6 +68,10 @@ Wonjoon jin, __Nuri Ryu__, Geonung Kim, Seung-Hwan Baek, Sunghyun Cho, "예술�
 
 
 ## Honors
+`Jan. 2026`
+__Outstanding Paper Award__
+- Awarded by the Graduate School of Artificial Intelligence, POSTECH
+
 `July. 2025`
 __CLO Paper Award 2025__
 - Awarded by the Korea Computer Graphics Society and  <a href="https://www.clo3d.com/">CLO</a>
@@ -82,7 +86,7 @@ __Graduated Magna Cum Laude__
 
 `Mar. 2020`
 __Global Leadership Program Scholarship__
-> Awarded by the Department of Computer Science and Engineering, POSTECH
+- Awarded by the Department of Computer Science and Engineering, POSTECH
 
 ## Experiences
 `Jan. 2022 - Feb. 2022`
@@ -99,6 +103,18 @@ __Peer Review__
 > International Conference on Computer Vision (ICCV)
 
 > The Winter Conference on Applications of Computer Vision (WACV)
+
+__Teaching Assistant__
+
+`Fall 2023`
+> CSED551: Computational Photography
+
+`Spring 2024`
+> CSED103: Introduction to Programming
+
+`Spring 2025`
+> AI&Big Data Academy, Generative Models
+
 
 ## Language
 
@@ -134,4 +150,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-Nov. 2025
+Jan. 2026
