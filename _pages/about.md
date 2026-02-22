@@ -142,6 +142,7 @@ header:
 # Recent News
 ---
 
+| **02/2026** | Our paper on neural inter-reflection modeling for garment fold rendering is accepted to <a href="https://eg2026.github.io/" target="_blank" style="color: #a76bcf;">Eurographics 2026</a>. |
 | **11/2025** | Our paper on a novel structure-preservation loss (SPL) is accepted to <a href="https://wacv.thecvf.com/Conferences/2026" target="_blank" style="color: #a76bcf;">WACV 2026</a>. |
 | **05/2025** | Our paper on 3D Refinement (Elevate3D) is accepted to <a href="https://s2025.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH 2025</a>. |
 | **09/2023** | Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>. |
@@ -152,6 +153,16 @@ header:
 ---
 
 <table>
+  <tr>
+    <td class="publication-image">
+      <img src="/assets/images/eg_2026.png" alt="Image description" style="width: 100%;">
+    </td>
+    <td class="publication-details">
+      <h4>Neural Local Inter-reflection Modeling for Garment Fold Rendering</h4>
+      <div class="authors">Jooeun Son, <strong>Nuri Ryu</strong>, Gyoonseo Kim, Joo Ho Lee, Seungyong Lee</div>
+      <div class="conference"><strong>Eurographics</strong>, Aachen, Germany, 2026 </div>
+    </td>
+  </tr>
   <tr>
     <td class="publication-image">
       <img src="/assets/images/spl.png" alt="Image description" style="width: 100%;">
