@@ -155,7 +155,7 @@ header:
 <table>
   <tr>
     <td class="publication-image">
-      <img src="/assets/images/eg_2026.png" alt="Image description" style="width: 100%;">
+      <img src="/assets/images/eg_2026_small.png" alt="Image description" style="width: 100%;">
     </td>
     <td class="publication-details">
       <h4>Neural Local Inter-reflection Modeling for Garment Fold Rendering</h4>
