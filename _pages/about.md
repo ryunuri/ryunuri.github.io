@@ -165,12 +165,18 @@ header:
   </tr>
   <tr>
     <td class="publication-image">
-      <img src="/assets/images/spl.png" alt="Image description" style="width: 100%;">
+      <img src="/assets/images/spl_thumb.png" alt="Image description" style="width: 100%;">
     </td>
     <td class="publication-details">
       <h4>Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss</h4>
       <div class="authors">Minsu Gong*, <strong>Nuri Ryu*</strong>, Jungseul Ok, Sunghyun Cho</div>
       <div class="conference"><strong>WACV</strong>, Tucson, Arizona, 2026 </div>
+      <div class="links">
+        <a href="https://gongms00.github.io/SPL-project-page/" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
+        <a href="https://www.arxiv.org/abs/2601.16645" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
+        <a href="https://github.com/gongms00/SPL" class="badge"><i class="fas fa-code"></i>Code</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
+      </div>
     </td>
   </tr>
   <tr>
