@@ -175,7 +175,18 @@ header:
         <a href="https://gongms00.github.io/SPL-project-page/" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://www.arxiv.org/abs/2601.16645" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://github.com/gongms00/SPL" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex3')"><i class="fas fa-book"></i>BibTeX</a>
+      </div>
+      <div id="bibtex3" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex3')"><i class="fas fa-copy"></i> Copy</button>
+        <pre class="bibtex-content">
+@inproceedings{gong2026spl,
+  title={Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss},
+  author={Gong, Minsu and Ryu, Nuri and Ok, Jungseul and Cho, Sunghyun},
+  booktitle={Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},
+  year={2026},
+}
+        </pre>
       </div>
     </td>
   </tr>
@@ -191,10 +202,10 @@ header:
         <a href="http://cg.postech.ac.kr/research/Elevate3D" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://www.arxiv.org/abs/2507.11465" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://github.com/ryunuri/Elevate3D" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex2')"><i class="fas fa-book"></i>BibTeX</a>
       </div>
-      <div id="bibtex1" class="bibtex">
-        <button class="copy-btn" onclick="copyBibtex('bibtex1')"><i class="fas fa-copy"></i> Copy</button>
+      <div id="bibtex2" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex2')"><i class="fas fa-copy"></i> Copy</button>
         <pre class="bibtex-content">
 @inproceedings{10.1145/3721238.3730701,
 author = {Ryu, Nuri and Won, Jiyun and Son, Jooeun and Gong, Minsu and Lee, Joo-Haeng and Cho, Sunghyun},
@@ -228,10 +239,10 @@ series = {SIGGRAPH '25}
         <a href="http://cg.postech.ac.kr/research/POP3D" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://arxiv.org/abs/2309.10279" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://github.com/ryunuri/POP3D" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex2')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex1')"><i class="fas fa-book"></i>BibTeX</a>
       </div>
-      <div id="bibtex2" class="bibtex">
-        <button class="copy-btn" onclick="copyBibtex('bibtex2')"><i class="fas fa-copy"></i> Copy</button>
+      <div id="bibtex1" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex1')"><i class="fas fa-copy"></i> Copy</button>
         <pre class="bibtex-content">
 @inproceedings{10.1145/3610548.3618240,
   author    = {Ryu, Nuri and Gong, Minsu and Kim, Geonung and Lee, Joo-Haeng and Cho, Sunghyun},
@@ -264,10 +275,10 @@ series = {SIGGRAPH '25}
         <a href="https://jinwonjoon.github.io/dr3d/" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
         <a href="https://arxiv.org/abs/2211.16798" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
         <a href="https://jinwonjoon.github.io/dr3d/" class="badge"><i class="fas fa-code"></i>Code</a>
-        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex3')"><i class="fas fa-book"></i>BibTeX</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex0')"><i class="fas fa-book"></i>BibTeX</a>
       </div>
-      <div id="bibtex3" class="bibtex">
-        <button class="copy-btn" onclick="copyBibtex('bibtex3')"><i class="fas fa-copy"></i> Copy</button>
+      <div id="bibtex0" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex0')"><i class="fas fa-copy"></i> Copy</button>
         <pre class="bibtex-content">
 @inproceedings{10.1145/3550469.3555422,
   author = {Jin, Wonjoon and Ryu, Nuri and Kim, Geonung and Baek, Seung-Hwan and Cho, Sunghyun},
