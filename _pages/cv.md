@@ -33,6 +33,11 @@ __Ph.D student, Computer Graphics Laboratory__
 __B.S., Computer Science and Engineering__ 
 - Pohang University of Science and Technology (POSTECH), Pohang, South Korea.
 
+## Research Experience
+
+`Apr. 2026 - Sept. 2026`
+__Visiting Graduate Student, <a href="https://www.ucsd.edu/">University of California San Diego</a>__
+- Hosted by Prof. <a href="https://cseweb.ucsd.edu/~ravir/">Ravi Ramamoorthi</a>
 
 ## Publications
 

@@ -142,11 +142,44 @@ header:
 # Recent News
 ---
 
-| **02/2026** | Our paper on neural inter-reflection modeling for garment fold rendering is accepted to <a href="https://eg2026.github.io/" target="_blank" style="color: #a76bcf;">Eurographics 2026</a>. |
-| **11/2025** | Our paper on a novel structure-preservation loss (SPL) is accepted to <a href="https://wacv.thecvf.com/Conferences/2026" target="_blank" style="color: #a76bcf;">WACV 2026</a>. |
-| **05/2025** | Our paper on 3D Refinement (Elevate3D) is accepted to <a href="https://s2025.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH 2025</a>. |
-| **09/2023** | Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>. |
-| **09/2022** | Our paper on 3D GAN adaptation to artistic drawings (Dr.3D) is accepted to <a href="https://sa2022.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2022</a>. |
+<table>
+  <tr>
+    <td class="date"><strong>04/2026</strong></td>
+    <td class="content">
+      I began my research visit at <a href="https://www.ucsd.edu/" target="_blank" style="color: #a76bcf;">UC San Diego</a> as a visiting graduate student, hosted by <a href="https://cseweb.ucsd.edu/~ravir/" target="_blank" style="color: #a76bcf;">Prof. Ravi Ramamoorthi</a>.
+    </td>
+  </tr>
+  <tr>
+    <td class="date"><strong>02/2026</strong></td>
+    <td class="content">
+      Our paper on neural inter-reflection modeling for garment fold rendering is accepted to <a href="https://eg2026.github.io/" target="_blank" style="color: #a76bcf;">Eurographics 2026</a>.
+    </td>
+  </tr>
+  <tr>
+    <td class="date"><strong>11/2025</strong></td>
+    <td class="content">
+      Our paper on a novel structure-preservation loss (SPL) is accepted to <a href="https://wacv.thecvf.com/Conferences/2026" target="_blank" style="color: #a76bcf;">WACV 2026</a>.
+    </td>
+  </tr>
+  <tr>
+    <td class="date"><strong>05/2025</strong></td>
+    <td class="content">
+      Our paper on 3D Refinement (Elevate3D) is accepted to <a href="https://s2025.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH 2025</a>.
+    </td>
+  </tr>
+  <tr>
+    <td class="date"><strong>09/2023</strong></td>
+    <td class="content">
+      Our paper on 3D reconstruction from a single image (POP3D) is accepted to <a href="https://sa2023.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2023</a>.
+    </td>
+  </tr>
+  <tr>
+    <td class="date"><strong>09/2022</strong></td>
+    <td class="content">
+      Our paper on 3D GAN adaptation to artistic drawings (Dr.3D) is accepted to <a href="https://sa2022.siggraph.org/" target="_blank" style="color: #a76bcf;">SIGGRAPH Asia 2022</a>.
+    </td>
+  </tr>
+</table>
 
 
 # Publications
