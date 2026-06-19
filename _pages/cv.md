@@ -108,14 +108,20 @@ __Internship at InnerSensor__
 
 ## Activities
 __Peer Review__
+
+`2026`
 > ACM SIGGRAPH Asia
 
+`2025`
 > International Conference on Computer Vision (ICCV)
 
+`2026`
 > The European Conference on Computer Vision (ECCV)
 
+`2025`
 > The Winter Conference on Applications of Computer Vision (WACV)
 
+`2026`
 > The British Machine Vision Conference (BMVC)
 
 __Teaching Assistant__
