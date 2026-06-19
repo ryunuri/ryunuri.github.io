@@ -108,9 +108,15 @@ __Internship at InnerSensor__
 
 ## Activities
 __Peer Review__
+> ACM SIGGRAPH Asia
+
 > International Conference on Computer Vision (ICCV)
 
+> The European Conference on Computer Vision (ECCV)
+
 > The Winter Conference on Applications of Computer Vision (WACV)
+
+> The British Machine Vision Conference (BMVC)
 
 __Teaching Assistant__
 
@@ -158,4 +164,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-Jan. 2026
+June. 2026
