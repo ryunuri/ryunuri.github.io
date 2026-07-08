@@ -152,7 +152,7 @@ header:
   <tr>
     <td class="date"><strong>02/2026</strong></td>
     <td class="content">
-      Our paper on neural inter-reflection modeling for garment fold rendering is accepted to <a href="https://eg2026.github.io/" target="_blank" style="color: #a76bcf;">Eurographics 2026</a>.
+      Our paper on neural inter-reflection modeling for garment fold rendering is accepted to <a href="https://onlinelibrary.wiley.com/doi/10.1111/cgf.70348" target="_blank" style="color: #a76bcf;">Computer Graphics Forum</a> (Proc. Eurographics 2026).
     </td>
   </tr>
   <tr>
@@ -188,12 +188,64 @@ header:
 <table>
   <tr>
     <td class="publication-image">
+      <img src="/assets/images/SceneFrom3D_overview.jpg" alt="SceneFrom3D overview" style="width: 100%;">
+    </td>
+    <td class="publication-details">
+      <h4>SceneFrom3D: Geometry-Conditioned Outdoor 3D Scene Generation via View Scheduling with Object-Level Control</h4>
+      <div class="authors">Geonung Kim, Jeongeun Park, <strong>Nuri Ryu</strong>, Di Liu, Sunghyun Cho</div>
+      <div class="conference">arXiv preprint, 2026</div>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2607.04540" class="badge"><i class="fas fa-file-alt"></i>arXiv</a>
+        <a href="https://github.com/KIMGEONUNG/SceneFrom3D" class="badge"><i class="fas fa-code"></i>Code</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex5')"><i class="fas fa-book"></i>BibTeX</a>
+      </div>
+      <div id="bibtex5" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex5')"><i class="fas fa-copy"></i> Copy</button>
+        <pre class="bibtex-content">
+@misc{kim2026scenefrom3dgeometryconditionedoutdoor3d,
+  title = {SceneFrom3D: Geometry-Conditioned Outdoor 3D Scene Generation via View Scheduling with Object-Level Control},
+  author = {Geonung Kim and Jeongeun Park and Nuri Ryu and Di Liu and Sunghyun Cho},
+  year = {2026},
+  eprint = {2607.04540},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.GR},
+  url = {https://arxiv.org/abs/2607.04540},
+}
+        </pre>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td class="publication-image">
       <img src="/assets/images/eg_2026_small.png" alt="Image description" style="width: 100%;">
     </td>
     <td class="publication-details">
       <h4>Neural Local Inter-reflection Modeling for Garment Fold Rendering</h4>
       <div class="authors">Jooeun Son, <strong>Nuri Ryu</strong>, Gyoonseo Kim, Joo Ho Lee, Seungyong Lee</div>
-      <div class="conference"><strong>Eurographics</strong>, Aachen, Germany, 2026 </div>
+      <div class="conference"><strong>Computer Graphics Forum</strong> (Proc. Eurographics), 2026</div>
+      <div class="links">
+        <a href="https://spock-the-wizard.github.io/garment-fold-rendering/" class="badge"><i class="fas fa-external-link-alt"></i>Project</a>
+        <a href="https://onlinelibrary.wiley.com/doi/10.1111/cgf.70348" class="badge"><i class="fas fa-file-alt"></i>Paper</a>
+        <a href="javascript:void(0);" class="badge" onclick="toggleBibtex('bibtex4')"><i class="fas fa-book"></i>BibTeX</a>
+      </div>
+      <div id="bibtex4" class="bibtex">
+        <button class="copy-btn" onclick="copyBibtex('bibtex4')"><i class="fas fa-copy"></i> Copy</button>
+        <pre class="bibtex-content">
+@article{https://doi.org/10.1111/cgf.70348,
+  author = {Son, Jooeun and Ryu, Nuri and Kim, Gyoonseo and Lee, Joo Ho and Lee, Seungyong},
+  title = {Neural Local Inter-reflection Modeling for Garment Fold Rendering},
+  journal = {Computer Graphics Forum},
+  volume = {n/a},
+  number = {n/a},
+  pages = {e70348},
+  keywords = {CCS Concepts, • Computing methodologies → Rendering},
+  doi = {https://doi.org/10.1111/cgf.70348},
+  url = {https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.70348},
+  eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/cgf.70348},
+  year = {2026},
+}
+        </pre>
+      </div>
     </td>
   </tr>
   <tr>

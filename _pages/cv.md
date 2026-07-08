@@ -46,7 +46,10 @@ __Visiting Graduate Student, <a href="https://www.ucsd.edu/">University of Calif
 *\* Denotes equal contribution*
 
 `2026`
-Jooeun Son, __Nuri Ryu__, Gyoonseo Kim, Joo Ho Lee, Seungyong Lee, "Neural Local Inter-reflection Modeling for Garment Fold Rendering", __Eurographics__ 2026
+Geonung Kim, Jeongeun Park, __Nuri Ryu__, Di Liu, Sunghyun Cho, "SceneFrom3D: Geometry-Conditioned Outdoor 3D Scene Generation via View Scheduling with Object-Level Control", arXiv preprint, 2026
+
+`2026`
+Jooeun Son, __Nuri Ryu__, Gyoonseo Kim, Joo Ho Lee, Seungyong Lee, "Neural Local Inter-reflection Modeling for Garment Fold Rendering", __Computer Graphics Forum__ (Proc. Eurographics), 2026
 
 `2026`
 Minsu Gong\*, __Nuri Ryu__\*, Jungseul Ok, Sunghyun Cho, “Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss”, The IEEE/CVF Winter Conference on Applications of Computer Vision (__WACV__) 2026
