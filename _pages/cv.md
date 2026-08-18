@@ -35,7 +35,7 @@ __B.S., Computer Science and Engineering__
 
 ## Research Experience
 
-`Apr. 2026 - Sept. 2026`
+`Apr. 2026 - Aug. 2026`
 __Visiting Graduate Student, <a href="https://www.ucsd.edu/">University of California San Diego</a>__
 - Hosted by Prof. <a href="https://cseweb.ucsd.edu/~ravir/">Ravi Ramamoorthi</a>
 
@@ -121,7 +121,7 @@ __Peer Review__
 `2026`
 > The European Conference on Computer Vision (ECCV)
 
-`2025`
+`2025, 2026`
 > The Winter Conference on Applications of Computer Vision (WACV)
 
 `2026`
