@@ -173,4 +173,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-June. 2026
+Aug. 2026
