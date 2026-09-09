@@ -18,7 +18,7 @@ Graduate School of Artificial Intelligence, Computer Graphics Laboratory.
 |
 <i class="fa-brands fa-github"></i> <a href="http://github.com/ryunuri">Github</a>
 |
-<i class="fab fa-fw fa-square-x-twitter"></i> <a href="https://x.com/nuri_ryu">@nuri_ryu</a>
+<i class="fa-solid fa-graduation-cap"></i> <a href="https://scholar.google.com/citations?hl=ko&user=Iki36HsAAAAJ">Google Scholar</a>
 </div>
 
 ## Education
