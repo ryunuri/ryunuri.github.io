@@ -45,6 +45,9 @@ __Visiting Graduate Student, <a href="https://www.ucsd.edu/">University of Calif
 
 *\* Denotes equal contribution*
 
+`2027`
+__Nuri Ryu__, Jooeun Son, Sunghyun Cho, "Denoiser-Rectified Score Distillation for Efficient, High-Quality Visual Synthesis", International Conference on 3D Vision (__3DV__) 2027
+
 `2026`
 Geonung Kim, Jeongeun Park, __Nuri Ryu__, Di Liu, Sunghyun Cho, "SceneFrom3D: Geometry-Conditioned Outdoor 3D Scene Generation via View Scheduling with Object-Level Control", arXiv preprint, 2026
 
@@ -112,6 +115,9 @@ __Internship at InnerSensor__
 ## Activities
 __Peer Review__
 
+`2027`
+> International Conference on 3D Vision (3DV)
+
 `2026`
 > ACM SIGGRAPH Asia
 
@@ -173,4 +179,4 @@ __C#__
 > Used Xamarin to build an Android app.
 
 ## Last Updated
-Aug. 2026
+Dec. 2026

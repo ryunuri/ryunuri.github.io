@@ -144,6 +144,12 @@ header:
 
 <table>
   <tr>
+    <td class="date"><strong>12/2026</strong></td>
+    <td class="content">
+      Our paper on efficient score distillation without oversaturation and oversmoothing (DRSD) is accepted to <a href="https://3dvconf.github.io/2027/" target="_blank" style="color: #a76bcf;">3DV 2027</a>.
+    </td>
+  </tr>
+  <tr>
     <td class="date"><strong>04/2026</strong></td>
     <td class="content">
       I began my research visit at <a href="https://www.ucsd.edu/" target="_blank" style="color: #a76bcf;">UC San Diego</a> as a visiting graduate student, hosted by <a href="https://cseweb.ucsd.edu/~ravir/" target="_blank" style="color: #a76bcf;">Prof. Ravi Ramamoorthi</a>.
@@ -186,6 +192,16 @@ header:
 ---
 
 <table>
+  <tr>
+    <td class="publication-image">
+      <img src="/assets/images/drsd.png" alt="DRSD teaser" style="width: 100%;">
+    </td>
+    <td class="publication-details">
+      <h4>Denoiser-Rectified Score Distillation for Efficient, High-Quality Visual Synthesis</h4>
+      <div class="authors"><strong>Nuri Ryu</strong>, Jooeun Son, Sunghyun Cho</div>
+      <div class="conference"><strong>3DV</strong>, Thessaloniki, Greece, 2027</div>
+    </td>
+  </tr>
   <tr>
     <td class="publication-image">
       <img src="/assets/images/SceneFrom3D_overview.jpg" alt="SceneFrom3D overview" style="width: 100%;">
